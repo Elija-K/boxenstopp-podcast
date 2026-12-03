@@ -5,3 +5,7 @@ raw
 .DS_Store
 __pycache__
 .venv
+
+# Ruby / Bundler
+/vendor/
+/.bundle/
