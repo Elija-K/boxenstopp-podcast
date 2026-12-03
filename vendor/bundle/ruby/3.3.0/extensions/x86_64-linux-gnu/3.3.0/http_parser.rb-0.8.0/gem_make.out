@@ -3,17 +3,17 @@ current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby
 creating Makefile
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/http_parser.rb-0.8.0/ext/ruby_http_parser
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-wsoxlp sitelibdir\=./.gem.20261203-130371-wsoxlp clean
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-ja3dal sitelibdir\=./.gem.20261203-88867-ja3dal clean
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/http_parser.rb-0.8.0/ext/ruby_http_parser
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-wsoxlp sitelibdir\=./.gem.20261203-130371-wsoxlp
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-ja3dal sitelibdir\=./.gem.20261203-88867-ja3dal
 compiling ruby_http_parser.c
 compiling ryah_http_parser.c
 linking shared-object ruby_http_parser.so
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/http_parser.rb-0.8.0/ext/ruby_http_parser
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-wsoxlp sitelibdir\=./.gem.20261203-130371-wsoxlp install
-/usr/bin/install -c -m 0755 ruby_http_parser.so ./.gem.20261203-130371-wsoxlp
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-ja3dal sitelibdir\=./.gem.20261203-88867-ja3dal install
+/usr/bin/install -c -m 0755 ruby_http_parser.so ./.gem.20261203-88867-ja3dal
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/http_parser.rb-0.8.0/ext/ruby_http_parser
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-wsoxlp sitelibdir\=./.gem.20261203-130371-wsoxlp clean
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-ja3dal sitelibdir\=./.gem.20261203-88867-ja3dal clean

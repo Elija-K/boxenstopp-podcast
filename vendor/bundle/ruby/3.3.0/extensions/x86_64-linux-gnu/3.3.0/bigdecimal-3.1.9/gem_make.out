@@ -28,17 +28,17 @@ checking for RB_WARN_CATEGORY_DEPRECATED in ruby.h... yes
 creating Makefile
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/bigdecimal-3.1.9/ext/bigdecimal
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-2i2rjy sitelibdir\=./.gem.20261203-130371-2i2rjy clean
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-26kia6 sitelibdir\=./.gem.20261203-88867-26kia6 clean
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/bigdecimal-3.1.9/ext/bigdecimal
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-2i2rjy sitelibdir\=./.gem.20261203-130371-2i2rjy
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-26kia6 sitelibdir\=./.gem.20261203-88867-26kia6
 compiling bigdecimal.c
 compiling missing.c
 linking shared-object bigdecimal.so
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/bigdecimal-3.1.9/ext/bigdecimal
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-2i2rjy sitelibdir\=./.gem.20261203-130371-2i2rjy install
-/usr/bin/install -c -m 0755 bigdecimal.so ./.gem.20261203-130371-2i2rjy
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-26kia6 sitelibdir\=./.gem.20261203-88867-26kia6 install
+/usr/bin/install -c -m 0755 bigdecimal.so ./.gem.20261203-88867-26kia6
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/bigdecimal-3.1.9/ext/bigdecimal
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-2i2rjy sitelibdir\=./.gem.20261203-130371-2i2rjy clean
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-26kia6 sitelibdir\=./.gem.20261203-88867-26kia6 clean

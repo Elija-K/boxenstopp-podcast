@@ -9,16 +9,16 @@ checking for whether -std=c99 is accepted as CFLAGS... yes
 creating Makefile
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/json-2.9.1/ext/json/ext/parser
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-a0ifdo sitelibdir\=./.gem.20261203-130371-a0ifdo clean
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-frm30s sitelibdir\=./.gem.20261203-88867-frm30s clean
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/json-2.9.1/ext/json/ext/parser
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-a0ifdo sitelibdir\=./.gem.20261203-130371-a0ifdo
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-frm30s sitelibdir\=./.gem.20261203-88867-frm30s
 compiling parser.c
 linking shared-object json/ext/parser.so
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/json-2.9.1/ext/json/ext/parser
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-a0ifdo sitelibdir\=./.gem.20261203-130371-a0ifdo install
-/usr/bin/install -c -m 0755 parser.so ./.gem.20261203-130371-a0ifdo/json/ext
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-frm30s sitelibdir\=./.gem.20261203-88867-frm30s install
+/usr/bin/install -c -m 0755 parser.so ./.gem.20261203-88867-frm30s/json/ext
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/json-2.9.1/ext/json/ext/parser
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-a0ifdo sitelibdir\=./.gem.20261203-130371-a0ifdo clean
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-frm30s sitelibdir\=./.gem.20261203-88867-frm30s clean

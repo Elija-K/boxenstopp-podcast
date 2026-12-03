@@ -3,10 +3,10 @@ current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby
 creating Makefile
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/commonmarker-0.23.11/ext/commonmarker
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-dpgf9a sitelibdir\=./.gem.20261203-130371-dpgf9a clean
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-v298xd sitelibdir\=./.gem.20261203-88867-v298xd clean
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/commonmarker-0.23.11/ext/commonmarker
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-dpgf9a sitelibdir\=./.gem.20261203-130371-dpgf9a
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-v298xd sitelibdir\=./.gem.20261203-88867-v298xd
 compiling arena.c
 compiling autolink.c
 compiling blocks.c
@@ -63,8 +63,8 @@ compiling xml.c
 linking shared-object commonmarker/commonmarker.so
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/commonmarker-0.23.11/ext/commonmarker
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-dpgf9a sitelibdir\=./.gem.20261203-130371-dpgf9a install
-/usr/bin/install -c -m 0755 commonmarker.so ./.gem.20261203-130371-dpgf9a/commonmarker
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-v298xd sitelibdir\=./.gem.20261203-88867-v298xd install
+/usr/bin/install -c -m 0755 commonmarker.so ./.gem.20261203-88867-v298xd/commonmarker
 
 current directory: /home/someone/Documents/boxenstopp-podcast/vendor/bundle/ruby/3.3.0/gems/commonmarker-0.23.11/ext/commonmarker
-make DESTDIR\= sitearchdir\=./.gem.20261203-130371-dpgf9a sitelibdir\=./.gem.20261203-130371-dpgf9a clean
+make DESTDIR\= sitearchdir\=./.gem.20261203-88867-v298xd sitelibdir\=./.gem.20261203-88867-v298xd clean
