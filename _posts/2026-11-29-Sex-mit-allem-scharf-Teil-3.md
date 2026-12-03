@@ -5,11 +5,11 @@ series:
   name: "Sex, mit allem, scharf"
   part: 3
 speaker: "Martin Schnetzler"
-duration: "71:11"
+duration: "71:10"
 image: "episodes/2026-11-01-Sex-mit-allem-scharf-Flyer.png"
 audio:
   url: "2026-11-29-Sex-mit-allem-scharf-Teil-3.mp3"
-  size: 40579603
+  size: 68377232
 transcripts:
   json: 2026-11-29-Sex-mit-allem-scharf-Teil-3.json
   vtt: 2026-11-29-Sex-mit-allem-scharf-Teil-3.vtt
